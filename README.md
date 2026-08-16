@@ -9,6 +9,7 @@ Intelligent CV / job-offer matching assistant with missing-skills analysis.
 | Document | Role |
 |---|---|
 | [docs/api-contract.md](docs/api-contract.md) | Frozen HTTP API contract (W1) |
+| [docs/architecture.md](docs/architecture.md) | Modules, communication, nominal scenarios |
 | [docs/scope.md](docs/scope.md) | Scope, timeline, principles |
 | [docs/schema.md](docs/schema.md) | CV / offer schema + annotation rules |
 | [docs/spike-questions.md](docs/spike-questions.md) | 10 frozen decisions |
