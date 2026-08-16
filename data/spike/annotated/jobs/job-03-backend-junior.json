@@ -1,0 +1,68 @@
+{
+  "source_id": "spike:job-03-backend-junior",
+  "raw_text_file": "data/spike/raw/jobs/job-03-backend-junior.txt",
+  "is_valid": true,
+  "title": "Junior Backend Developer (Python)",
+  "company": "Parcelly",
+  "location": {
+    "city": "Manchester",
+    "country": "GB",
+    "remote": "onsite"
+  },
+  "contract_type": "permanent",
+  "experience_years": {
+    "min": 0,
+    "max": 2
+  },
+  "education_level": "bachelor_or_bootcamp",
+  "languages": [
+    {
+      "code": "en",
+      "level": "B2",
+      "required": true,
+      "source": "English at professional level (B2+)"
+    }
+  ],
+  "skills": [
+    {
+      "raw": "Python",
+      "required": true,
+      "source": "Working knowledge of Python"
+    },
+    {
+      "raw": "SQL",
+      "required": true,
+      "source": "Basic SQL"
+    },
+    {
+      "raw": "Docker",
+      "required": false,
+      "source": "Willingness to learn Docker"
+    },
+    {
+      "raw": "FastAPI",
+      "required": false,
+      "source": "FastAPI or Django exposure"
+    },
+    {
+      "raw": "Django",
+      "required": false,
+      "source": "FastAPI or Django exposure"
+    },
+    {
+      "raw": "RabbitMQ",
+      "required": false,
+      "source": "Interest in message queues (RabbitMQ / SQS)"
+    },
+    {
+      "raw": "SQS",
+      "required": false,
+      "source": "Interest in message queues (RabbitMQ / SQS)"
+    }
+  ],
+  "salary": null,
+  "annotation_notes": [
+    "Docker 'willingness to learn' → required=false (ambiguous → nice-to-have rule).",
+    "Onsite Manchester → location filter will exclude remote-only candidates unless they relocate."
+  ]
+}

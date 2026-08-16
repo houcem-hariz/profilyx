@@ -1,0 +1,23 @@
+Senior Frontend Engineer
+Company: Brightline Software
+Location: Remote (Europe timezones UTC+0 to UTC+2)
+Contract: Permanent
+Experience: 5+ years
+
+What you will do
+Own the frontend architecture of our SaaS dashboard. Ship polished UI, mentor mid-level engineers, and partner with design.
+
+Must-have qualifications
+- 5+ years of frontend engineering experience
+- Expert-level React and TypeScript
+- Deep understanding of accessibility (WCAG) and performance
+- Experience with design systems and component libraries
+- Excellent written and spoken English (C1)
+
+Preferred
+- Next.js App Router experience
+- Playwright or Cypress end-to-end testing
+- Basic GraphQL knowledge
+
+Benefits include equity, home-office stipend, and conference budget.
+We use modern tools across the company — ignore marketing keyword lists at the bottom of third-party postings.

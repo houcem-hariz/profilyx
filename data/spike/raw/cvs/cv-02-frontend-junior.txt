@@ -1,0 +1,27 @@
+Sam Rivera
+Frontend Developer
+Madrid, Spain | Open to remote EU roles
+
+Experience
+
+Frontend Developer — Pixelate Studio
+June 2023 – Present
+- Implemented marketing sites and dashboards with React and Next.js
+- Styled components with Tailwind CSS
+- Collaborated with designers in Figma
+- Added Cypress smoke tests for critical flows
+
+Intern — WebStart Agency
+January 2023 – May 2023
+- Built landing pages in HTML, CSS and JavaScript
+- Learned Git workflows and code review basics
+
+Education
+Bachelor in Software Engineering — Universidad Politécnica de Madrid — 2023
+
+Languages
+- Spanish: native
+- English: fluent (C1)
+
+Skills
+React, Next.js, JavaScript, TypeScript, Tailwind CSS, Cypress, Figma, Git

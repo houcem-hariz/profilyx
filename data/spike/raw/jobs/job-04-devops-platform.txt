@@ -1,0 +1,29 @@
+Platform & DevOps Engineer
+Company: Yoummday
+Location: Munich / Berlin / Halle — Hybrid
+Contract: Permanent
+Experience: mid/senior
+
+Your mission
+Own our Microsoft Azure cloud platform, CI/CD, and cost efficiency for a product used by 25,000+ freelancers.
+
+Responsibilities
+- Design and operate Azure infrastructure (compute, networking, identity)
+- Infrastructure as Code with Terraform
+- Improve GitLab CI/CD and developer self-service
+- Monitoring, logging, alerting
+- Work with security on IAM, RBAC, Zero Trust controls
+- FinOps: cloud cost monitoring and optimization
+
+Requirements
+- Hands-on Microsoft Azure experience
+- Strong Terraform (or Bicep/ARM) and CI/CD skills
+- Docker and Kubernetes (or Azure ACA/ACI)
+- Scripting in Python, PowerShell or Bash
+- Practical security knowledge (IAM, RBAC)
+- Fluent English; German is a plus
+
+Nice to have
+- Azure certifications
+- FinOps frameworks
+- Experience with GDPR / ISO 27001 / SOC 2

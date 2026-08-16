@@ -1,0 +1,73 @@
+{
+  "source_id": "spike:job-02-frontend-senior",
+  "raw_text_file": "data/spike/raw/jobs/job-02-frontend-senior.txt",
+  "is_valid": true,
+  "title": "Senior Frontend Engineer",
+  "company": "Brightline Software",
+  "location": {
+    "city": null,
+    "country": null,
+    "remote": "remote"
+  },
+  "contract_type": "permanent",
+  "experience_years": {
+    "min": 5,
+    "max": null
+  },
+  "education_level": null,
+  "languages": [
+    {
+      "code": "en",
+      "level": "C1",
+      "required": true,
+      "source": "Excellent written and spoken English (C1)"
+    }
+  ],
+  "skills": [
+    {
+      "raw": "React",
+      "required": true,
+      "source": "Expert-level React and TypeScript"
+    },
+    {
+      "raw": "TypeScript",
+      "required": true,
+      "source": "Expert-level React and TypeScript"
+    },
+    {
+      "raw": "accessibility (WCAG)",
+      "required": true,
+      "source": "Deep understanding of accessibility (WCAG) and performance"
+    },
+    {
+      "raw": "design systems",
+      "required": true,
+      "source": "Experience with design systems and component libraries"
+    },
+    {
+      "raw": "Next.js",
+      "required": false,
+      "source": "Next.js App Router experience"
+    },
+    {
+      "raw": "Playwright",
+      "required": false,
+      "source": "Playwright or Cypress end-to-end testing"
+    },
+    {
+      "raw": "Cypress",
+      "required": false,
+      "source": "Playwright or Cypress end-to-end testing"
+    },
+    {
+      "raw": "GraphQL",
+      "required": false,
+      "source": "Basic GraphQL knowledge"
+    }
+  ],
+  "salary": null,
+  "annotation_notes": [
+    "Remote Europe UTC+0..+2 → remote=remote; location filter may still apply timezone preferences later.",
+    "Benefits ignored. Soft skills (mentor) ignored."
+  ]
+}

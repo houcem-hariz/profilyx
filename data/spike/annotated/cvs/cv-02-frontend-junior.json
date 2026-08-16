@@ -1,0 +1,125 @@
+{
+  "raw_text_file": "data/spike/raw/cvs/cv-02-frontend-junior.txt",
+  "model_version": "manual-spike@v1",
+  "raw_extraction": null,
+  "profile": {
+    "title": "Frontend Developer",
+    "location": {
+      "city": "Madrid",
+      "country": "ES",
+      "remote": "remote"
+    },
+    "experiences": [
+      {
+        "title": "Frontend Developer",
+        "company": "Pixelate Studio",
+        "start_date": "2023-06",
+        "end_date": null,
+        "skills_raw": [
+          {
+            "raw": "React",
+            "source": "Implemented marketing sites and dashboards with React and Next.js"
+          },
+          {
+            "raw": "Next.js",
+            "source": "Implemented marketing sites and dashboards with React and Next.js"
+          },
+          {
+            "raw": "Tailwind CSS",
+            "source": "Styled components with Tailwind CSS"
+          },
+          {
+            "raw": "Figma",
+            "source": "Collaborated with designers in Figma"
+          },
+          {
+            "raw": "Cypress",
+            "source": "Added Cypress smoke tests for critical flows"
+          }
+        ]
+      },
+      {
+        "title": "Intern",
+        "company": "WebStart Agency",
+        "start_date": "2023-01",
+        "end_date": "2023-05",
+        "skills_raw": [
+          {
+            "raw": "HTML",
+            "source": "Built landing pages in HTML, CSS and JavaScript"
+          },
+          {
+            "raw": "CSS",
+            "source": "Built landing pages in HTML, CSS and JavaScript"
+          },
+          {
+            "raw": "JavaScript",
+            "source": "Built landing pages in HTML, CSS and JavaScript"
+          },
+          {
+            "raw": "Git",
+            "source": "Learned Git workflows and code review basics"
+          }
+        ]
+      }
+    ],
+    "declared_skills": [
+      {
+        "raw": "React",
+        "source": "Skills\nReact, Next.js, JavaScript, TypeScript, Tailwind CSS, Cypress, Figma, Git"
+      },
+      {
+        "raw": "Next.js",
+        "source": "Skills\nReact, Next.js, JavaScript, TypeScript, Tailwind CSS, Cypress, Figma, Git"
+      },
+      {
+        "raw": "JavaScript",
+        "source": "Skills\nReact, Next.js, JavaScript, TypeScript, Tailwind CSS, Cypress, Figma, Git"
+      },
+      {
+        "raw": "TypeScript",
+        "source": "Skills\nReact, Next.js, JavaScript, TypeScript, Tailwind CSS, Cypress, Figma, Git"
+      },
+      {
+        "raw": "Tailwind CSS",
+        "source": "Skills\nReact, Next.js, JavaScript, TypeScript, Tailwind CSS, Cypress, Figma, Git"
+      },
+      {
+        "raw": "Cypress",
+        "source": "Skills\nReact, Next.js, JavaScript, TypeScript, Tailwind CSS, Cypress, Figma, Git"
+      },
+      {
+        "raw": "Figma",
+        "source": "Skills\nReact, Next.js, JavaScript, TypeScript, Tailwind CSS, Cypress, Figma, Git"
+      },
+      {
+        "raw": "Git",
+        "source": "Skills\nReact, Next.js, JavaScript, TypeScript, Tailwind CSS, Cypress, Figma, Git"
+      }
+    ],
+    "languages": [
+      {
+        "code": "es",
+        "level": "C2",
+        "source": "Spanish: native"
+      },
+      {
+        "code": "en",
+        "level": "C1",
+        "source": "English: fluent (C1)"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor in Software Engineering",
+        "school": "Universidad Politécnica de Madrid",
+        "year": 2023
+      }
+    ],
+    "user_edited_fields": []
+  },
+  "annotation_notes": [
+    "Next.js implies React and JavaScript via the normalization table.",
+    "TypeScript appears only in declared_skills — useful for practiced vs declared distinction."
+  ]
+}

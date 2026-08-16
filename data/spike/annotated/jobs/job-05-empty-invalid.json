@@ -1,0 +1,24 @@
+{
+  "source_id": "spike:job-05-empty-invalid",
+  "raw_text_file": "data/spike/raw/jobs/job-05-empty-invalid.txt",
+  "is_valid": false,
+  "title": "Data Analyst",
+  "company": "Example Corp",
+  "location": {
+    "city": "Düsseldorf",
+    "country": "DE",
+    "remote": null
+  },
+  "contract_type": null,
+  "experience_years": {
+    "min": null,
+    "max": null
+  },
+  "education_level": null,
+  "languages": [],
+  "skills": [],
+  "salary": null,
+  "annotation_notes": [
+    "Description < 200 useful characters → is_valid=false, skip LLM extraction."
+  ]
+}

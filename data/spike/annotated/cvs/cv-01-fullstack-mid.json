@@ -1,0 +1,138 @@
+{
+  "raw_text_file": "data/spike/raw/cvs/cv-01-fullstack-mid.txt",
+  "model_version": "manual-spike@v1",
+  "raw_extraction": null,
+  "profile": {
+    "title": "Full Stack Developer",
+    "location": {
+      "city": "Lyon",
+      "country": "FR",
+      "remote": "hybrid"
+    },
+    "experiences": [
+      {
+        "title": "Full Stack Developer",
+        "company": "Horizon Digital",
+        "start_date": "2022-03",
+        "end_date": null,
+        "skills_raw": [
+          {
+            "raw": "React 18",
+            "source": "Rewrote the customer dashboard frontend in React 18 and TypeScript"
+          },
+          {
+            "raw": "TypeScript",
+            "source": "Rewrote the customer dashboard frontend in React 18 and TypeScript"
+          },
+          {
+            "raw": "Node.js",
+            "source": "Built REST APIs with Node.js and Express"
+          },
+          {
+            "raw": "Express",
+            "source": "Built REST APIs with Node.js and Express"
+          },
+          {
+            "raw": "PostgreSQL",
+            "source": "Migrated reporting data to PostgreSQL"
+          },
+          {
+            "raw": "Docker",
+            "source": "Introduced Docker for local development"
+          }
+        ]
+      },
+      {
+        "title": "Junior Web Developer",
+        "company": "SoftCraft",
+        "start_date": "2020-09",
+        "end_date": "2022-02",
+        "skills_raw": [
+          {
+            "raw": "React",
+            "source": "Developed UI components with React"
+          },
+          {
+            "raw": "PHP",
+            "source": "Maintained a legacy PHP Laravel module"
+          },
+          {
+            "raw": "Laravel",
+            "source": "Maintained a legacy PHP Laravel module"
+          },
+          {
+            "raw": "Jest",
+            "source": "Wrote unit tests with Jest"
+          }
+        ]
+      }
+    ],
+    "declared_skills": [
+      {
+        "raw": "React",
+        "source": "Skills\nReact, TypeScript, Node.js, Express, PostgreSQL, Docker, Git, Jest, Laravel"
+      },
+      {
+        "raw": "TypeScript",
+        "source": "Skills\nReact, TypeScript, Node.js, Express, PostgreSQL, Docker, Git, Jest, Laravel"
+      },
+      {
+        "raw": "Node.js",
+        "source": "Skills\nReact, TypeScript, Node.js, Express, PostgreSQL, Docker, Git, Jest, Laravel"
+      },
+      {
+        "raw": "Express",
+        "source": "Skills\nReact, TypeScript, Node.js, Express, PostgreSQL, Docker, Git, Jest, Laravel"
+      },
+      {
+        "raw": "PostgreSQL",
+        "source": "Skills\nReact, TypeScript, Node.js, Express, PostgreSQL, Docker, Git, Jest, Laravel"
+      },
+      {
+        "raw": "Docker",
+        "source": "Skills\nReact, TypeScript, Node.js, Express, PostgreSQL, Docker, Git, Jest, Laravel"
+      },
+      {
+        "raw": "Git",
+        "source": "Skills\nReact, TypeScript, Node.js, Express, PostgreSQL, Docker, Git, Jest, Laravel"
+      },
+      {
+        "raw": "Jest",
+        "source": "Skills\nReact, TypeScript, Node.js, Express, PostgreSQL, Docker, Git, Jest, Laravel"
+      },
+      {
+        "raw": "Laravel",
+        "source": "Skills\nReact, TypeScript, Node.js, Express, PostgreSQL, Docker, Git, Jest, Laravel"
+      }
+    ],
+    "languages": [
+      {
+        "code": "fr",
+        "level": "C2",
+        "source": "French: native"
+      },
+      {
+        "code": "en",
+        "level": "B2",
+        "source": "English: professional working proficiency (B2)"
+      },
+      {
+        "code": "es",
+        "level": "A2",
+        "source": "Spanish: basic"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master in Computer Science",
+        "school": "University of Lyon",
+        "year": 2020
+      }
+    ],
+    "user_edited_fields": []
+  },
+  "annotation_notes": [
+    "Laravel implies PHP via the normalization table (decision #1).",
+    "No LLM-inferred skills beyond the static implication table."
+  ]
+}

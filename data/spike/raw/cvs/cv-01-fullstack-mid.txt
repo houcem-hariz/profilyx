@@ -1,0 +1,32 @@
+Alex Morgan
+Full Stack Developer
+Lyon, France | Remote-friendly | alex.morgan@email.com
+
+Professional summary
+Full stack developer with 4 years of experience building web applications in React, TypeScript and Node.js.
+
+Experience
+
+Full Stack Developer — Horizon Digital (Lyon)
+March 2022 – Present
+- Rewrote the customer dashboard frontend in React 18 and TypeScript
+- Built REST APIs with Node.js and Express
+- Migrated reporting data to PostgreSQL
+- Introduced Docker for local development
+
+Junior Web Developer — SoftCraft
+September 2020 – February 2022
+- Developed UI components with React
+- Maintained a legacy PHP Laravel module
+- Wrote unit tests with Jest
+
+Education
+Master in Computer Science — University of Lyon — 2020
+
+Languages
+- French: native
+- English: professional working proficiency (B2)
+- Spanish: basic
+
+Skills
+React, TypeScript, Node.js, Express, PostgreSQL, Docker, Git, Jest, Laravel

@@ -1,0 +1,22 @@
+Junior Backend Developer (Python)
+Company: Parcelly
+Location: Manchester, UK (Onsite)
+Contract: Permanent
+Experience: 0–2 years
+
+Role overview
+Join our logistics API team. You will write Python services, learn production practices, and ship small features with guidance from seniors.
+
+Requirements
+- Degree in CS or related field, or equivalent bootcamp experience
+- Working knowledge of Python
+- Basic SQL
+- Willingness to learn Docker
+- English at professional level (B2+)
+
+Nice to have
+- FastAPI or Django exposure
+- Any public GitHub projects
+- Interest in message queues (RabbitMQ / SQS)
+
+This is an onsite role in Manchester. Relocating candidates welcome.

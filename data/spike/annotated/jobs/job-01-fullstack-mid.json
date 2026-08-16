@@ -1,0 +1,73 @@
+{
+  "source_id": "spike:job-01-fullstack-mid",
+  "raw_text_file": "data/spike/raw/jobs/job-01-fullstack-mid.txt",
+  "is_valid": true,
+  "title": "Full Stack Engineer (React / Node.js)",
+  "company": "Northwind Labs",
+  "location": {
+    "city": "London",
+    "country": "GB",
+    "remote": "hybrid"
+  },
+  "contract_type": "permanent",
+  "experience_years": {
+    "min": 3,
+    "max": 5
+  },
+  "education_level": "bachelor",
+  "languages": [
+    {
+      "code": "en",
+      "level": "C1",
+      "required": true,
+      "source": "Fluent English required"
+    }
+  ],
+  "skills": [
+    {
+      "raw": "React",
+      "required": true,
+      "source": "Strong experience with React and TypeScript"
+    },
+    {
+      "raw": "TypeScript",
+      "required": true,
+      "source": "Strong experience with React and TypeScript"
+    },
+    {
+      "raw": "Node.js",
+      "required": true,
+      "source": "Solid Node.js and Express skills"
+    },
+    {
+      "raw": "Express",
+      "required": true,
+      "source": "Solid Node.js and Express skills"
+    },
+    {
+      "raw": "PostgreSQL",
+      "required": true,
+      "source": "Experience with PostgreSQL"
+    },
+    {
+      "raw": "Docker",
+      "required": false,
+      "source": "Docker experience"
+    },
+    {
+      "raw": "Next.js",
+      "required": false,
+      "source": "Familiarity with Next.js"
+    },
+    {
+      "raw": "GraphQL",
+      "required": false,
+      "source": "GraphQL is a plus"
+    }
+  ],
+  "salary": null,
+  "annotation_notes": [
+    "REST APIs listed under responsibilities → treated as required practice but not as a named skill row (covered by Node/Express).",
+    "Education preferred not mandatory → education_level extracted, never blocking per decision #2."
+  ]
+}

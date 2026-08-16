@@ -1,0 +1,29 @@
+Full Stack Engineer (React / Node.js)
+Company: Northwind Labs
+Location: London, United Kingdom (Hybrid — 2 days in office)
+Contract: Permanent full-time
+Experience: 3–5 years
+
+About the role
+We are looking for a Full Stack Engineer to build and maintain our customer-facing web platform.
+
+Responsibilities
+- Design and implement features across the stack using React and Node.js
+- Build and consume REST APIs
+- Write tests and collaborate with product designers
+- Improve CI pipelines and developer experience
+
+Requirements
+- 3 to 5 years of professional software development experience
+- Strong experience with React and TypeScript
+- Solid Node.js and Express skills
+- Experience with PostgreSQL
+- Fluent English required
+
+Nice to have
+- Docker experience
+- Familiarity with Next.js
+- GraphQL is a plus
+
+Education
+Bachelor's degree in Computer Science or equivalent preferred (not mandatory)

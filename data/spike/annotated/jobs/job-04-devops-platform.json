@@ -1,0 +1,125 @@
+{
+  "source_id": "spike:job-04-devops-platform",
+  "raw_text_file": "data/spike/raw/jobs/job-04-devops-platform.txt",
+  "is_valid": true,
+  "title": "Platform & DevOps Engineer",
+  "company": "Yoummday",
+  "location": {
+    "city": "Munich",
+    "country": "DE",
+    "remote": "hybrid"
+  },
+  "contract_type": "permanent",
+  "experience_years": {
+    "min": null,
+    "max": null
+  },
+  "education_level": null,
+  "languages": [
+    {
+      "code": "en",
+      "level": "C1",
+      "required": true,
+      "source": "Fluent English"
+    },
+    {
+      "code": "de",
+      "level": "B1",
+      "required": false,
+      "source": "German is a plus"
+    }
+  ],
+  "skills": [
+    {
+      "raw": "Microsoft Azure",
+      "required": true,
+      "source": "Hands-on Microsoft Azure experience"
+    },
+    {
+      "raw": "Terraform",
+      "required": true,
+      "source": "Strong Terraform (or Bicep/ARM) and CI/CD skills"
+    },
+    {
+      "raw": "Bicep",
+      "required": false,
+      "source": "Strong Terraform (or Bicep/ARM) and CI/CD skills"
+    },
+    {
+      "raw": "ARM",
+      "required": false,
+      "source": "Strong Terraform (or Bicep/ARM) and CI/CD skills"
+    },
+    {
+      "raw": "CI/CD",
+      "required": true,
+      "source": "Strong Terraform (or Bicep/ARM) and CI/CD skills"
+    },
+    {
+      "raw": "Docker",
+      "required": true,
+      "source": "Docker and Kubernetes (or Azure ACA/ACI)"
+    },
+    {
+      "raw": "Kubernetes",
+      "required": true,
+      "source": "Docker and Kubernetes (or Azure ACA/ACI)"
+    },
+    {
+      "raw": "Python",
+      "required": false,
+      "source": "Scripting in Python, PowerShell or Bash"
+    },
+    {
+      "raw": "PowerShell",
+      "required": false,
+      "source": "Scripting in Python, PowerShell or Bash"
+    },
+    {
+      "raw": "Bash",
+      "required": false,
+      "source": "Scripting in Python, PowerShell or Bash"
+    },
+    {
+      "raw": "IAM",
+      "required": true,
+      "source": "Practical security knowledge (IAM, RBAC)"
+    },
+    {
+      "raw": "RBAC",
+      "required": true,
+      "source": "Practical security knowledge (IAM, RBAC)"
+    },
+    {
+      "raw": "Azure certifications",
+      "required": false,
+      "source": "Azure certifications"
+    },
+    {
+      "raw": "FinOps",
+      "required": false,
+      "source": "FinOps frameworks"
+    },
+    {
+      "raw": "GDPR",
+      "required": false,
+      "source": "Experience with GDPR / ISO 27001 / SOC 2"
+    },
+    {
+      "raw": "ISO 27001",
+      "required": false,
+      "source": "Experience with GDPR / ISO 27001 / SOC 2"
+    },
+    {
+      "raw": "SOC 2",
+      "required": false,
+      "source": "Experience with GDPR / ISO 27001 / SOC 2"
+    }
+  ],
+  "salary": null,
+  "annotation_notes": [
+    "Proposition-level split: Terraform required; Bicep/ARM treated as alternatives → required=false.",
+    "Scripting languages listed as OR → all marked nice-to-have individually.",
+    "Outside pure web domain but kept as a diversity case for the spike."
+  ]
+}
