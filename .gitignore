@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Profilyx local
+.env
+.env.local
+api/.venv/
+api/storage/cvs/*
+!api/storage/cvs/.gitkeep
+web/node_modules/
+web/.next/
+web/.env.local

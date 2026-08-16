@@ -4,7 +4,7 @@ Intelligent CV / job-offer matching assistant with missing-skills analysis.
 
 **Tagline:** Your profile, your matches, and what still separates you from the role.
 
-## Documentation (before code)
+## Documentation
 
 | Document | Role |
 |---|---|
@@ -17,9 +17,63 @@ Intelligent CV / job-offer matching assistant with missing-skills analysis.
 | [docs/adr/](docs/adr/) | Architecture decision records |
 | [data/spike/](data/spike/) | Gold annotation set (5 offers + 2 CVs) |
 
+## Repository layout
+
+```
+api/     FastAPI backend
+web/     Next.js frontend
+docs/    Product and technical docs
+data/    Spike / datasets
+```
+
+## Quick start (W1)
+
+### 0. Environment
+
+```bash
+copy .env.example .env
+```
+
+### 1. Database (Docker Desktop required)
+
+Docker was not detected on this machine at scaffold time. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/), then:
+
+```bash
+docker compose up -d db
+```
+
+Postgres + pgvector on `localhost:5432` (see `.env`).
+
+### 2. API
+
+```bash
+cd api
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+```
+
+- Health: http://localhost:8000/api/v1/health
+- OpenAPI: http://localhost:8000/docs
+
+Route stubs from the API contract return `501` until implemented (except `/health`).
+
+### 3. Web
+
+```bash
+cd web
+copy .env.local.example .env.local
+npm install
+npm run dev
+```
+
+App: http://localhost:3000
+
 ## Status
 
-Project scope and documentary spike are ready. Implementation has not started.
+W1 foundations scaffold is in place: monorepo, API stubs, Next.js shell, Compose for Postgres.
+Next: auth + CV upload + profile CRUD.
 
 ## Language
 
