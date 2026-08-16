@@ -55,6 +55,16 @@ No auth.
 
 Minimal email/password for W1. Can be swapped later without changing resource endpoints.
 
+Minimal email/password for W1. Can be swapped later without changing resource endpoints.
+
+### Frontend session (W1 decision)
+
+- After successful `register` or `login`, the web app stores `access_token` in **`localStorage`** (key suggestion: `profilyx_access_token`).
+- Authenticated requests send header: `Authorization: Bearer <access_token>`.
+- On `logout` or HTTP `401`, remove the token from `localStorage` and redirect to `/login`.
+- Do not store the password. Do not log the token.
+- Known trade-off: XSS can read `localStorage`; acceptable for W1 with front hygiene. Cookie httpOnly is a later option (see ADR 008).
+
 ### `POST /auth/register`
 
 ```json
