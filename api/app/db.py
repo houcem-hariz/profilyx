@@ -1,7 +1,7 @@
 """Database helpers.
 
-W1: connection is optional. The API boots even if Postgres is down;
-routers that need the DB will fail clearly until the database is available.
+Creates tables on startup when the database is reachable.
+Supports Postgres (default) and SQLite for local smoke tests without Docker.
 """
 
 from collections.abc import Generator
@@ -21,6 +21,12 @@ _engine: Engine | None = None
 _SessionLocal: sessionmaker[Session] | None = None
 
 
+def _connect_args(database_url: str) -> dict:
+    if database_url.startswith("sqlite"):
+        return {"check_same_thread": False}
+    return {"connect_timeout": 2}
+
+
 def get_engine() -> Engine:
     global _engine, _SessionLocal
     if _engine is None:
@@ -28,7 +34,7 @@ def get_engine() -> Engine:
         _engine = create_engine(
             settings.database_url,
             pool_pre_ping=True,
-            connect_args={"connect_timeout": 2},
+            connect_args=_connect_args(settings.database_url),
         )
         _SessionLocal = sessionmaker(bind=_engine, autoflush=False, autocommit=False)
     return _engine
@@ -52,3 +58,11 @@ def check_db() -> bool:
         return True
     except Exception:
         return False
+
+
+def init_db() -> None:
+    # Import models so metadata is populated.
+    from app import models  # noqa: F401
+
+    engine = get_engine()
+    Base.metadata.create_all(bind=engine)

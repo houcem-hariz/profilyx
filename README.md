@@ -16,6 +16,7 @@ Intelligent CV / job-offer matching assistant with missing-skills analysis.
 | [docs/normalization-implications.md](docs/normalization-implications.md) | Deterministic implication table |
 | [docs/adr/](docs/adr/) | Architecture decision records |
 | [data/spike/](data/spike/) | Gold annotation set (5 offers + 2 CVs) |
+| [docs/frontend-auth-handoff.md](docs/frontend-auth-handoff.md) | Auth backend handoff for web partner |
 
 ## Repository layout
 
@@ -72,8 +73,8 @@ App: http://localhost:3000
 
 ## Status
 
-W1 foundations scaffold is in place: monorepo, API stubs, Next.js shell, Compose for Postgres.
-Next: auth + CV upload + profile CRUD.
+W1 foundations scaffold is in place. **Auth backend is implemented** (register/login/logout/me).
+Next for API: CV upload + profile CRUD. Partner: auth frontend.
 
 ## Language
 

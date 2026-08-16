@@ -226,3 +226,7 @@ api/storage/cvs/*
 web/node_modules/
 web/.next/
 web/.env.local
+
+# Local SQLite
+*.db
+*.db-journal
